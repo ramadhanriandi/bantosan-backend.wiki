@@ -1,0 +1,41 @@
+DISASTER
+- id : int
+- name : string
+- description : text
+- city : string
+- location : coordinates
+- category : string
+- status : string
+- image : file
+- reporter : int
+- createdAt : datetime
+
+USER
+- id : int
+- name : string
+- email : string
+- password : string
+- ktp : string
+- phone : string
+- address : string
+- verified : bool
+- image : file
+
+FUNDING
+- id : int
+- name : string
+- description : text
+- target : float
+- day : int
+- address : string
+- image : file
+- publisher : int
+- createdAt : datetime
+
+DONATION
+- id : int
+- disaster : int
+- donor : int 
+- nominal : float
+- anonymous : bool
+- createdAt : datetime
