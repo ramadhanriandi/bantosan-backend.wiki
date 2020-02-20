@@ -34,7 +34,7 @@ FUNDING
 
 DONATION
 - id : int
-- disaster : int
+- funding : int
 - donor : int 
 - nominal : bigDecimal
 - anonymous : bool
