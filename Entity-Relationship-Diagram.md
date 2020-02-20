@@ -1,0 +1,1 @@
+![er-diagram](https://github.com/ramadhanriandi/bantosan-backend/blob/master/docs/ER%20Diagram.png)
