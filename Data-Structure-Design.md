@@ -29,6 +29,7 @@ FUNDING
 - day : int
 - address : string
 - image : file
+- disaster : int
 - publisher : int
 - createdAt : datetime
 
