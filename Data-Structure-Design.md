@@ -25,7 +25,7 @@ FUNDING
 - id : int
 - name : string
 - description : text
-- target : float
+- target : bigDecimal
 - day : int
 - address : string
 - image : file
@@ -36,6 +36,6 @@ DONATION
 - id : int
 - disaster : int
 - donor : int 
-- nominal : float
+- nominal : bigDecimal
 - anonymous : bool
 - createdAt : datetime
