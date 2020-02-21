@@ -63,7 +63,6 @@
 - account : int
 - nominal : bigDecimal
 - anonymous : bool
-- account : int 
 - invoice : file
 - isVerified : bool
 - createdBy : int
