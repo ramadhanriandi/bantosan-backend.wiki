@@ -50,7 +50,7 @@
 - image : file
 - accountNumber : string
 - accountHolder : string
-- bankName : string
+- bank : string
 - isVerified: bool
 - createdBy : int
 - updatedBy : int
