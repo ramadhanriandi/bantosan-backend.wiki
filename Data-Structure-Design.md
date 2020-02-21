@@ -1,5 +1,31 @@
-DISASTER
-- id : int
+### ADMIN
+- adminId : int
+- name : string
+- email : string
+- password : string
+- createdBy : int
+- updatedBy : int
+- createdDate : datetime
+- updatedDate : datetime
+
+### USER
+- userId : int
+- name : string
+- email : string
+- password : string
+- phone : string
+- address : string
+- avatar : file
+- identityNumber : string
+- identityFile : file
+- isVerified : bool
+- createdBy : int
+- updatedBy : int
+- createdDate : datetime
+- updatedDate : datetime
+
+### DISASTER
+- disasterId : int
 - name : string
 - description : text
 - city : string
@@ -7,36 +33,51 @@ DISASTER
 - category : string
 - status : string
 - image : file
-- reporter : int
-- createdAt : datetime
+- isVerified : bool
+- createdBy : int
+- updatedBy : int
+- createdDate : datetime
+- updatedDate : datetime
 
-USER
-- id : int
-- name : string
-- email : string
-- password : string
-- ktp : string
-- phone : string
-- address : string
-- verified : bool
-- image : file
-
-FUNDING
-- id : int
+### FUNDING
+- fundingId : int
 - name : string
 - description : text
+- city : string
+- disaster : int
 - target : bigDecimal
 - day : int
-- address : string
 - image : file
-- disaster : int
-- publisher : int
-- createdAt : datetime
+- accountNumber : string
+- accountHolder : string
+- bankName : string
+- isVerified: bool
+- createdBy : int
+- updatedBy : int
+- createdDate : datetime
+- updatedDate : datetime
 
-DONATION
-- id : int
+### DONATION
+- donationId : int
 - funding : int
-- donor : int 
+- account : int
 - nominal : bigDecimal
 - anonymous : bool
-- createdAt : datetime
+- account : int 
+- invoice : file
+- isVerified : bool
+- createdBy : int
+- updatedBy : int
+- createdDate : datetime
+- updatedDate : datetime
+
+### BANK ACCOUNT
+- accountId : int
+- accountNumber : string
+- accountHolder : string
+- bankName : string
+- bankLogo : file
+- createdBy : int
+- updatedBy : int
+- createdDate : datetime
+- updatedDate : datetime
