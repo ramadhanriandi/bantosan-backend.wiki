@@ -17,13 +17,9 @@
 * Users can verify the status of donations on the fundraising made.
 * Users can see a list of donations and a summary of a fundraiser.
 * Users can make donations to fundraising available.
-* Users can attach proof of donations to a fundraiser.
-* Users can change donations with proof if they have not been verified by the admin.
-* Users can cancel a donation if it has not been verified by the admin.
 
 ## Admin
 * Admins can verify users who want to hold a fundraiser.
 * Admin can verify a disaster report.
-* Admins can deactivate a disaster report that don't have active fundraising so they don't show up.
+* Admins can deactivate a disaster report so they don't show up.
 * Admins can verify a fundraising.
-* Admins can disable fundraising so it doesn't show up.
