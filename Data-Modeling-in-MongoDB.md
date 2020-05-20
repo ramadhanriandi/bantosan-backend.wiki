@@ -26,10 +26,12 @@
 - createdAt: timestamp
 - updatedAt: timestamp
 - isDeleted: boolean
+- createdBy: { _id: objectId, username: string }
+- updatedBy: objectId
 
 ***
 
-### FUNDING
+### FUNDRAISING
 - _id: objectId
 - title: string
 - description: string
@@ -42,6 +44,10 @@
 - createdAt: timestamp
 - updatedAt: timestamp
 - isDeleted: boolean
+- createdBy: { _id: objectId, username: string, fullname: string }
+- updatedBy: objectId
+- banks: [{ name: string, accountNumber: string, accountHolder: string }]
+- totalDonation: double
 
 ***
 
@@ -52,14 +58,7 @@
 - status: string (option: "Rejected", "Pending", "Verified")
 - createdAt: timestamp
 - updatedAt: timestamp
-
-***
-
-### BANK
-- _id: objectId
-- name: string
-- accountHolder: string
-- accountNumber: string
-- createdAt: timestamp
-- updatedAt: timestamp
-- isDeleted: boolean
+- createdBy: { _id: objectId, username: string }
+- updatedBy: objectId
+- bank: { name: string, accountNumber: string }
+- fundraising: { _id: objectId, title: string }
