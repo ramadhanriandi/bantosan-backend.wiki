@@ -46,8 +46,9 @@
 - isDeleted: boolean
 - createdBy: { _id: objectId, username: string, fullname: string }
 - updatedBy: objectId
-- banks: [{ name: string, accountNumber: string, accountHolder: string }]
+- banks: [{ bankId: int, name: string, accountNumber: string, accountHolder: string }]
 - totalDonation: double
+- donationByBank: [{ bankId: int, total: double }]
 
 ***
 
@@ -60,5 +61,5 @@
 - updatedAt: timestamp
 - createdBy: { _id: objectId, username: string }
 - updatedBy: objectId
-- bank: { name: string, accountNumber: string }
+- bank: int
 - fundraising: { _id: objectId, title: string }
