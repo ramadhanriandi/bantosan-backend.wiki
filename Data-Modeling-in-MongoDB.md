@@ -27,6 +27,8 @@
 - updatedAt: timestamp
 - isDeleted: boolean
 
+***
+
 ### FUNDING
 - _id: objectId
 - title: string
@@ -41,6 +43,8 @@
 - updatedAt: timestamp
 - isDeleted: boolean
 
+***
+
 ### DONATION
 - _id: objectId
 - nominal: double
@@ -48,6 +52,8 @@
 - status: string (option: "Rejected", "Pending", "Verified")
 - createdAt: timestamp
 - updatedAt: timestamp
+
+***
 
 ### BANK
 - _id: objectId
