@@ -49,6 +49,7 @@
 - banks: [{ bankId: int, name: string, accountNumber: string, accountHolder: string }]
 - totalDonation: double
 - donationByBank: [{ bankId: int, total: double }]
+- donaturs: int
 
 ***
 
