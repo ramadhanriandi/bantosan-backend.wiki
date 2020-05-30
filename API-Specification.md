@@ -290,7 +290,6 @@
 		"status": "Ongoing",
 		"endDate": ISODate("2012-10-15T21:26:17Z"),
 		"createdAt": ISODate("2012-10-15T21:26:17Z"),
-		"updatedAt": ISODate("2012-10-15T21:26:17Z"),
 		"createdBy": {
 			"id": "asdasfasfqwafw2",
 			"username": "your_username",
@@ -446,6 +445,105 @@
 	- Authorization: `Bearer jwt_token_here`
 - Path Variable :
 	- `id` : string
+- Response Body (Success) :
+```
+{
+	"data": {
+		"id": "asfaslfaslfbasldas"
+	}
+}
+```
+
+# Donation API
+
+## Get All Donation
+- Endpoint : `/donations`
+- HTTP Method : `GET`
+- Request Header :
+	- Accept : `application/json`
+	- Authorization: `Bearer jwt_token_here`
+- Request Parameter : 
+	- `userId` : string
+	- `fundraisingId` : string
+- Response Body (Success) :
+```
+{
+	"data": [{
+		"id": "asfaslfaslfbasldas",
+		"nominal": 10000.00,
+		"proof": "asfjasasdasdafasfjwoqjfa;",
+		"status": "Pending",
+		"createdAt": ISODate("2012-10-15T21:26:17Z"),
+		"createdBy": {
+			"id": "asdasfasfqwafw2",
+			"username": "your_username",
+		},
+		"fundraising": {
+			"title": "Bantuan Banjir Palu"
+		}
+	}, {
+		"id": "asfaslfaslfbasldas",
+		"nominal": 10000.00,
+		"proof": "asfjasasdasdafasfjwoqjfa;",
+		"status": "Pending",
+		"createdAt": ISODate("2012-10-15T21:26:17Z"),
+		"createdBy": {
+			"id": "asdasfasfqwafw2",
+			"username": "your_username",
+		},
+		"fundraising": {
+			"title": "Bantuan Banjir Palu"
+		}
+	}]
+}
+```
+
+## Post a Donation
+- Endpoint : `/donations`
+- HTTP Method : `POST`
+- Request Header :
+	- Accept : `application/json`
+	- Authorization: `Bearer jwt_token_here`
+- Request Body :
+```
+{
+	"nominal": 10000.00,
+	"proof": "asfjasasdasdafasfjwoqjfa;",
+	"createdBy": {
+		"id": "asdasfasfqwafw2",
+		"username": "your_username",
+	},
+	"bank": 0,
+	"fundraising": {
+		"id": "asfaslfaslfbasldas"
+		"title": "Bantuan Banjir Palu"
+	}
+}
+```
+- Response Body (Success) :
+```
+{
+	"data": {
+		"id": "asfaslfaslfbasldas"
+	}
+}
+```
+
+## Update a Donation
+- Endpoint : `/donations/{id}`
+- HTTP Method : `PUT`
+- Request Header :
+	- Accept : `application/json`
+	- Authorization: `Bearer jwt_token_here`
+- Path Variable :
+	- `id` : string
+- Request Body :
+```
+{
+	"id": "asfaslfaslfbasldas"
+	"status": "Pending"
+}
+```
 - Response Body (Success) :
 ```
 {
