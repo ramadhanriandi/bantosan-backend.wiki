@@ -7,8 +7,8 @@
 - phone: string (null)
 - status: string (option: "Unverified", "Rejected", "Pending", "Verified")
 - role: string (option: "User", "Admin")
-- avatar: objectId-file(null)
-- identity: objectId-file (null)
+- avatar: binary (null)
+- identity: binary (null)
 - createdAt: timestamp
 - updatedAt: timestamp
 
@@ -35,7 +35,7 @@
 - _id: objectId
 - title: string
 - description: string
-- image: objectId-file
+- image: binary 
 - day: int
 - target: double
 - status: string (option: "Done", "Rejected", "Pending", "Ongoing")
@@ -55,7 +55,7 @@
 ### DONATION
 - _id: objectId
 - nominal: double
-- proof: objectId-file
+- proof: binary 
 - status: string (option: "Rejected", "Pending", "Verified")
 - createdAt: timestamp
 - updatedAt: timestamp
