@@ -69,6 +69,42 @@
 }
 ```
 
+## Update User by Id
+- Endpoint : `/users/{id}`
+- HTTP Method : `PUT`
+- Request Header :
+	- Accept : `application/json`
+- Path Variable :
+	- `id` : string
+- Request Body :
+```
+{
+	"username": "your_username",
+	"email": "your_email@gmail.com",
+	"password": "your_password",
+	"fullname": "Your Fullname",
+	"phone": "1231241212",
+	"status": "Verified",
+	"avatar": "iashfoasfaisbfoabowfab",
+	"identity": "safasfasfasgafa"
+}
+```
+- Response Body (Success) :
+```
+{
+	"data": {
+		"id": "asfaslfaslfbasldas",
+		"username": "your_username",
+		"email": "your_email@gmail.com",
+		"fullname": "Your Fullname",
+		"phone": "1231241212",
+		"status": "Verified",
+		"role": "User",
+		"avatar": "iashfoasfaisbfoabowfab"
+	}
+}
+```
+
 # Disaster API
 
 ## Get All Disaster
