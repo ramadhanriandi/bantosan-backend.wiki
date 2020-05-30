@@ -51,7 +51,7 @@
 - HTTP Method : `GET`
 - Request Header :
 	- Accept : `application/json`
-        - Authorization: `Bearer jwt_token_here`
+	- Authorization: `Bearer jwt_token_here`
 - Path Variable :
 	- `id` : string
 - Response Body (Success) :
@@ -165,7 +165,7 @@
 - HTTP Method : `POST`
 - Request Header :
 	- Accept : `application/json`
-        - Authorization: `Bearer jwt_token_here`
+	- Authorization: `Bearer jwt_token_here`
 - Request Body :
 ```
 {
