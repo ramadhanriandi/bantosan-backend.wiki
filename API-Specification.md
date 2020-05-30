@@ -123,7 +123,8 @@
 		"updatedAt": ISODate("2012-10-15T21:26:17Z"),
 		"createdBy": {
 			"id": "asdasfasfqwafw2",
-			"username": "your_username"
+			"username": "your_username",
+			"fullname": "Your Fullname"
 		},
 		"totalDonation": 5000000.00
 	}, {
@@ -138,9 +139,36 @@
 		"updatedAt": ISODate("2012-10-15T21:26:17Z"),
 		"createdBy": {
 			"id": "asdasfasfqwafw2",
-			"username": "your_username"
+			"username": "your_username",
+			"fullname": "Your Fullname"
 		},
 		"totalDonation": 5000000.00
 	}]
+}
+```
+
+## Get Fundraising by Id
+- Endpoint : `/fundraisings/{id}`
+- HTTP Method : `GET`
+- Request Header :
+	- Accept : `application/json`
+- Path Variable :
+	- `id` : string
+- Response Body (Success) :
+```
+{
+	"data": {
+		"id": "asfaslfaslfbasldas",
+		"title": "Bantuan Banjir Palu",
+		"description": "Any description here",
+		"image": "asfjasasdasdafasfjwoqjfa;",
+		"target": 10000000.00,
+		"endDate": ISODate("2012-10-15T21:26:17Z"),
+		"createdBy": {
+			"fullname": "Your Fullname"
+		},
+		"totalDonation": 5000000.00,
+		"donaturs": 403
+	}
 }
 ```
