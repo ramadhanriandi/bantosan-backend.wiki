@@ -75,6 +75,7 @@
 - HTTP Method : `PUT`
 - Request Header :
 	- Accept : `application/json`
+	- Authorization: `Bearer jwt_token_here`
 - Path Variable :
 	- `id` : string
 - Request Body :
