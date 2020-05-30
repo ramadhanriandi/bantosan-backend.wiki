@@ -16,7 +16,9 @@
 ```
 {
 	"data": {
-		"token": "jwt_token_here"
+		"token": "jwt_token_here",
+		"id": "asfhasofhashiaps",
+		"role": "User"
 	}
 }
 ```
@@ -40,6 +42,29 @@
 	"data": {
 		"username": "your_username",
 		"email": "your_email"
+	}
+}
+```
+
+## Get User by Id
+- Endpoint : `/users/{id}`
+- HTTP Method : `GET`
+- Request Header :
+	- Accept : `application/json`
+- Path Variable :
+	- `id` : string
+- Response Body (Success) :
+```
+{
+	"data": {
+		"id": "asfaslfaslfbasldas",
+		"username": "your_username",
+		"email": "your_email@gmail.com",
+		"fullname": "Your Fullname",
+		"phone": "1231241212",
+		"status": "Verified",
+		"role": "User",
+		"avatar": "iashfoasfaisbfoabowfab"
 	}
 }
 ```
