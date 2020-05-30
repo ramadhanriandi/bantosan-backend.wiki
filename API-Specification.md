@@ -51,6 +51,7 @@
 - HTTP Method : `GET`
 - Request Header :
 	- Accept : `application/json`
+        - Authorization: `Bearer jwt_token_here`
 - Path Variable :
 	- `id` : string
 - Response Body (Success) :
@@ -156,6 +157,48 @@
 			"username": "your_username"
 		}
 	}]
+}
+```
+
+## Post a Disaster
+- Endpoint : `/disasters`
+- HTTP Method : `POST`
+- Request Header :
+	- Accept : `application/json`
+        - Authorization: `Bearer jwt_token_here`
+- Request Body :
+```
+{
+	"name": "Banjir Palu",
+	"category": "Flood",
+	"description": "Any description here",
+	"location": { 
+		"name": "Kec. Palu",
+		"map": {
+			"type": "Point",
+			"coordinates": [10.123, 214.12]
+		}
+	},
+	"evidence": "any_domain_here",
+}
+```
+- Response Body (Success) :
+```
+{
+	"data": {
+		"id": "asfaslfaslfbasldas",
+		"name": "Banjir Palu",
+		"category": "Flood",
+		"description": "Any description here",
+		"location": { 
+			"name": "Kec. Palu",
+			"map": {
+				"type": "Point",
+				"coordinates": [10.123, 214.12]
+			}
+		},
+		"evidence": "any_domain_here",
+	}
 }
 ```
 
