@@ -16,9 +16,7 @@
 ```
 {
 	"data": {
-		"token": "jwt_token_here",
-		"id": "asfhasofhashiaps",
-		"role": "User"
+		"token": "jwt_token_here"
 	}
 }
 ```
