@@ -108,6 +108,7 @@
 	- Accept : `application/json`
 - Request Parameter :
 	- `display` : string
+	- `userId` : string
 - Response Body (Success) :
 ```
 {
@@ -276,6 +277,7 @@
 - Request Parameter :
 	- `limit` : int
 	- `status` : string
+	- `userId` : string
 - Response Body (Success) :
 ```
 {
@@ -330,13 +332,125 @@
 		"title": "Bantuan Banjir Palu",
 		"description": "Any description here",
 		"image": "asfjasasdasdafasfjwoqjfa;",
+		"days": 100,
 		"target": 10000000.00,
 		"endDate": ISODate("2012-10-15T21:26:17Z"),
 		"createdBy": {
 			"fullname": "Your Fullname"
 		},
+		"updatedAt": ISODate("2012-10-15T21:26:17Z"),
+		"banks": [{
+			"bankId": 0,
+			"name": "BNI",
+			"accountNumber": "1241241241",
+			"accountHolder": "Any Name Here"
+		}, {
+			"bankId": 1,
+			"name": "BNI",
+			"accountNumber": "1241241241",
+			"accountHolder": "Any Name Here"
+		}],
 		"totalDonation": 5000000.00,
+		"donationByBank": [{
+			"bankId": 0,
+			"total": 241241231.00
+		}, {
+			"bankId": 1,
+			"total": 241241231.00
+		}]
 		"donaturs": 403
+	}
+}
+```
+
+## Post a Fundraising
+- Endpoint : `/fundraisings`
+- HTTP Method : `POST`
+- Request Header :
+	- Accept : `application/json`
+	- Authorization: `Bearer jwt_token_here`
+- Request Body :
+```
+{
+	"title": "Bantuan Banjir Palu",
+	"description": "Any description here",
+	"image": "asfjasasdasdafasfjwoqjfa;",
+	"days": 80,
+	"target": 10000000.00,
+	"banks": [{
+		"bankId": 0,
+		"name": "BNI",
+		"accountNumber": "1241241241",
+		"accountHolder": "Any Name Here"
+	}, {
+		"bankId": 1,
+		"name": "BNI",
+		"accountNumber": "1241241241",
+		"accountHolder": "Any Name Here"
+	}]
+}
+```
+- Response Body (Success) :
+```
+{
+	"data": {
+		"id": "asfaslfaslfbasldas"
+	}
+}
+```
+
+## Update a Fundraising
+- Endpoint : `/fundraisings/{id}`
+- HTTP Method : `PUT`
+- Request Header :
+	- Accept : `application/json`
+	- Authorization: `Bearer jwt_token_here`
+- Path Variable :
+	- `id` : string
+- Request Body :
+```
+{
+	"title": "Bantuan Banjir Palu",
+	"description": "Any description here",
+	"image": "asfjasasdasdafasfjwoqjfa;",
+	"days": 80,
+	"target": 10000000.00,
+	"status": "Ongoing",
+	"banks": [{
+		"bankId": 0,
+		"name": "BNI",
+		"accountNumber": "1241241241",
+		"accountHolder": "Any Name Here"
+	}, {
+		"bankId": 1,
+		"name": "BNI",
+		"accountNumber": "1241241241",
+		"accountHolder": "Any Name Here"
+	}]
+}
+```
+- Response Body (Success) :
+```
+{
+	"data": {
+		"id": "asfaslfaslfbasldas"
+	}
+}
+```
+
+## Delete a Fundraising
+- Endpoint : `/fundraisings/{id}`
+- HTTP Method : `DELETE`
+- Request Header :
+	- Accept : `application/json`
+	- Authorization: `Bearer jwt_token_here`
+- Path Variable :
+	- `id` : string
+- Response Body (Success) :
+```
+{
+	"data": {
+		"id": "asfaslfaslfbasldas"
 	}
 }
 ```
