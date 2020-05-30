@@ -239,6 +239,9 @@
 	},
 	"display": "Show",
 	"evidence": "any_domain_here",
+	"createdBy": {
+		"username": "your_username"
+	}
 }
 ```
 - Response Body (Success) :
@@ -415,6 +418,10 @@
 	"days": 80,
 	"target": 10000000.00,
 	"status": "Ongoing",
+	"createdBy": {
+		"username": "your_username",
+		"fullname": "Your Fullname"
+	},
 	"banks": [{
 		"bankId": 0,
 		"name": "BNI",
