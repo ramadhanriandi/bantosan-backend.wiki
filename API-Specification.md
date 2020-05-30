@@ -40,8 +40,7 @@
 ```
 {
 	"data": {
-		"username": "your_username",
-		"email": "your_email"
+		"id": "asdfasfasfasa"
 	}
 }
 ```
@@ -95,14 +94,7 @@
 ```
 {
 	"data": {
-		"id": "asfaslfaslfbasldas",
-		"username": "your_username",
-		"email": "your_email@gmail.com",
-		"fullname": "Your Fullname",
-		"phone": "1231241212",
-		"status": "Verified",
-		"role": "User",
-		"avatar": "iashfoasfaisbfoabowfab"
+		"id": "asfaslfaslfbasldas"
 	}
 }
 ```
@@ -161,28 +153,14 @@
 }
 ```
 
-## Post a Disaster
-- Endpoint : `/disasters`
-- HTTP Method : `POST`
+## Get Disaster by Id
+- Endpoint : `/disasters/{id}`
+- HTTP Method : `GET`
 - Request Header :
 	- Accept : `application/json`
 	- Authorization: `Bearer jwt_token_here`
-- Request Body :
-```
-{
-	"name": "Banjir Palu",
-	"category": "Flood",
-	"description": "Any description here",
-	"location": { 
-		"name": "Kec. Palu",
-		"map": {
-			"type": "Point",
-			"coordinates": [10.123, 214.12]
-		}
-	},
-	"evidence": "any_domain_here",
-}
-```
+- Path Variable :
+	- `id` : string
 - Response Body (Success) :
 ```
 {
@@ -199,6 +177,91 @@
 			}
 		},
 		"evidence": "any_domain_here",
+		"updatedAt": ISODate("2012-10-15T21:26:17Z"),
+	}
+}
+```
+
+## Post a Disaster
+- Endpoint : `/disasters`
+- HTTP Method : `POST`
+- Request Header :
+	- Accept : `application/json`
+	- Authorization: `Bearer jwt_token_here`
+- Request Body :
+```
+{
+	"name": "Banjir Palu",
+	"category": "Flood",
+	"status": "Verified",
+	"description": "Any description here",
+	"location": { 
+		"name": "Kec. Palu",
+		"map": {
+			"type": "Point",
+			"coordinates": [10.123, 214.12]
+		}
+	},
+	"evidence": "any_domain_here",
+}
+```
+- Response Body (Success) :
+```
+{
+	"data": {
+		"id": "asfaslfaslfbasldas"
+	}
+}
+```
+
+## Update a Disaster
+- Endpoint : `/disasters/{id}`
+- HTTP Method : `PUT`
+- Request Header :
+	- Accept : `application/json`
+	- Authorization: `Bearer jwt_token_here`
+- Path Variable :
+	- `id` : string
+- Request Body :
+```
+{
+	"name": "Banjir Palu",
+	"category": "Flood",
+	"description": "Any description here",
+	"status": "Verified",
+	"location": { 
+		"name": "Kec. Palu",
+		"map": {
+			"type": "Point",
+			"coordinates": [10.123, 214.12]
+		}
+	},
+	"display": "Show",
+	"evidence": "any_domain_here",
+}
+```
+- Response Body (Success) :
+```
+{
+	"data": {
+		"id": "asfaslfaslfbasldas"
+	}
+}
+```
+
+## Delete a Disaster
+- Endpoint : `/disasters/{id}`
+- HTTP Method : `DELETE`
+- Request Header :
+	- Accept : `application/json`
+	- Authorization: `Bearer jwt_token_here`
+- Path Variable :
+	- `id` : string
+- Response Body (Success) :
+```
+{
+	"data": {
+		"id": "asfaslfaslfbasldas"
 	}
 }
 ```
