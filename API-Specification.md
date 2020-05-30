@@ -43,3 +43,57 @@
 	}
 }
 ```
+
+# Disaster API
+
+## Get All Disaster
+- Endpoint : `/disasters`
+- HTTP Method : `GET`
+- Request Header :
+	- Accept : `application/json`
+- Request Parameter :
+	- `display` : String
+- Response Body (Success) :
+```
+{
+	"data": [{
+		"id": "asfaslfaslfbasldas",
+		"name": "Banjir Palu",
+		"category": "Flood",
+		"status": "Verified",
+		"location": { 
+			"name": "Kec. Palu",
+			"map": {
+				"type": "Point",
+				"coordinates": [10.123, 214.12]
+			}
+		},
+		"display": "Show",
+		"createdAt": ISODate("2012-10-15T21:26:17Z"),
+		"updatedAt": ISODate("2012-10-15T21:26:17Z"),
+		"createdBy": {
+			"id": "asdasfasfqwafw2",
+			"username": "your_username"
+		}
+	}, {
+		"id": "asfaslfaslfbasldas",
+		"name": "Banjir Palu",
+		"category": "Flood",
+		"status": "Verified",
+		"location": { 
+			"name": "Kec. Palu",
+			"map": {
+				"type": "Point",
+				"coordinates": [10.123, 214.12]
+			}
+		},
+		"display": "Show",
+		"createdAt": ISODate("2012-10-15T21:26:17Z"),
+		"updatedAt": ISODate("2012-10-15T21:26:17Z"),
+		"createdBy": {
+			"id": "asdasfasfqwafw2",
+			"username": "your_username"
+		}
+	}]
+}
+```
