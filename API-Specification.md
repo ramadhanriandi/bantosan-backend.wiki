@@ -97,6 +97,21 @@
 }
 ```
 
+## Logout
+- Endpoint : `/users/logout`
+- HTTP Method : `DELETE`
+- Request Header :
+	- Accept : `application/json`
+	- Authorization: `Bearer jwt_token_here`
+- Response Body (Success) :
+```
+{
+	"data": {
+		"id": "ajsfasfpasfa"
+	}
+}
+```
+
 # Disaster API
 
 ## Get All Disaster
