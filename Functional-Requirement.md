@@ -19,7 +19,7 @@
 * Users can make donations to fundraising available.
 
 ## Admin
-* Admins can verify users who want to hold a fundraiser.
+* Admin can verify users who want to hold a fundraiser.
 * Admin can verify a disaster report.
-* Admins can deactivate a disaster report so they don't show up.
-* Admins can verify a fundraising.
+* Admin can deactivate a disaster report so they don't show up.
+* Admin can verify a fundraising.
