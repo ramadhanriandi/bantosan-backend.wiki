@@ -43,6 +43,29 @@
 }
 ```
 
+## Get All Users
+- Endpoint : `/users`
+- HTTP Method : `GET`
+- Request Header :
+	- Accept : `application/json`
+	- Authorization: `Bearer jwt_token_here`
+- Response Body (Success) :
+```
+{
+	"data": [{
+		"id": "asfaslfaslfbasldas",
+		"username": "your_username",
+		"identity": "sadasdasasfas",
+		"status": "Verified",
+	}, {
+		"id": "asfaslfaslfbasldas",
+		"username": "your_username",
+		"identity": "sadasdasasfas",
+		"status": "Verified",
+	}]
+}
+```
+
 ## Get User by Id
 - Endpoint : `/users/{id}`
 - HTTP Method : `GET`
