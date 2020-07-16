@@ -121,8 +121,8 @@
 ```
 
 ## Logout
-- Endpoint : `/users/logout`
-- HTTP Method : `DELETE`
+- Endpoint : `/auth/logout`
+- HTTP Method : `POST`
 - Request Header :
 	- Accept : `application/json`
 	- Authorization: `Bearer jwt_token_here`
