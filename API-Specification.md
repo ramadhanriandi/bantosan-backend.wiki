@@ -1,7 +1,7 @@
 # User API
 
 ## Login
-- Endpoint : `/auth/login`
+- Endpoint : `/users/login`
 - HTTP Method : `POST`
 - Request Header :
 	- Accept : `application/json`
@@ -22,7 +22,7 @@
 ```
 
 ## Register
-- Endpoint : `/auth/register`
+- Endpoint : `/users/register`
 - HTTP Method : `POST`
 - Request Header :
 	- Accept : `application/json`
@@ -121,7 +121,7 @@
 ```
 
 ## Logout
-- Endpoint : `/auth/logout`
+- Endpoint : `/users/logout`
 - HTTP Method : `POST`
 - Request Header :
 	- Accept : `application/json`
