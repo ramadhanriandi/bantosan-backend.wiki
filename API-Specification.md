@@ -91,14 +91,16 @@
 - Response Body (Success) :
 ```
 {
-	"data": {
+	"errorMessage": null,
+	"errorCode": null,
+	"success": true,
+	"value": {
 		"id": "asfaslfaslfbasldas",
 		"username": "your_username",
 		"email": "your_email@gmail.com",
 		"fullname": "Your Fullname",
 		"phone": "1231241212",
 		"status": "Verified",
-		"role": "User",
 		"avatar": "iashfoasfaisbfoabowfab"
 	}
 }
