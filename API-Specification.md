@@ -132,7 +132,9 @@
 		"email": "email10@gmail.com",
 		"fullname": null,
 		"phone": "123456789",
-		"status": "Unverified"
+		"status": "Unverified",
+		"avatar": "iashfoasfaisbfoabowfab",
+		"identity": "safasfasfasgafa"
 	}
 }
 ```
