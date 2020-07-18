@@ -124,8 +124,15 @@
 - Response Body (Success) :
 ```
 {
-	"data": {
-		"id": "asfaslfaslfbasldas"
+	"errorMessage": null,
+	"errorCode": null,
+	"success": true,
+	"value": {
+		"username": "username8",
+		"email": "email10@gmail.com",
+		"fullname": null,
+		"phone": "123456789",
+		"status": "Unverified"
 	}
 }
 ```
@@ -139,9 +146,9 @@
 - Response Body (Success) :
 ```
 {
-	"data": {
-		"id": "ajsfasfpasfa"
-	}
+	"errorMessage": null,
+	"errorCode": null,
+	"success": true
 }
 ```
 
