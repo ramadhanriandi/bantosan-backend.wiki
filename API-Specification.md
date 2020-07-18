@@ -8,15 +8,25 @@
 - Request Body :
 ```
 {
-	"username": "your_username",
+	"username": "username9",
 	"password": "your_password"
 }
 ```
 - Response Body (Success) :
 ```
 {
-	"data": {
-		"token": "jwt_token_here"
+	"errorMessage": null,
+	"errorCode": null,
+	"success": true,
+	"value": {
+        	"id": "5f126fcb53a471233749cd85",
+        	"username": "username9",
+        	"email": "email9@gmail.com",
+        	"roles": [
+            		"ROLE_USER"
+        	],
+        	"tokenType": "Bearer",
+        	"accessToken": "eyJhbGciOiJIUzUxMiJ9.eyJzdWIiOiJ1c2VybmFtZTkiLCJpYXQiOjE1OTUwNDM4ODcsImV4cCI6MTU5NTEzMDI4N30.nrendSeE8sp643ZD_Nfk1G_ZxFk8Xgkk8a4YyEZ3eSk10CYN-g_XI5gni2jMAgRAeOTWps-cj9e3RfOE5VToA"
 	}
 }
 ```
@@ -37,9 +47,9 @@
 - Response Body (Success) :
 ```
 {
-	"data": {
-		"id": "asdfasfasfasa"
-	}
+	"errorMessage": null,
+	"errorCode": null,
+	"success": true
 }
 ```
 
