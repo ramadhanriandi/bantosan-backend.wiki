@@ -26,7 +26,7 @@
 - createdAt: timestamp
 - updatedAt: timestamp
 - isDeleted: boolean
-- createdBy: { _id: objectId, username: string }
+- reporter: { _id: objectId, username: string }
 - updatedBy: objectId
 
 ***
