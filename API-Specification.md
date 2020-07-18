@@ -189,7 +189,7 @@
 		"display": "Show",
 		"createdAt": ISODate("2012-10-15T21:26:17Z"),
 		"updatedAt": ISODate("2012-10-15T21:26:17Z"),
-		"createdBy": {
+		"reporter": {
 			"id": "asdasfasfqwafw2",
 			"username": "your_username"
 		}
@@ -208,7 +208,7 @@
 		"display": "Show",
 		"createdAt": ISODate("2012-10-15T21:26:17Z"),
 		"updatedAt": ISODate("2012-10-15T21:26:17Z"),
-		"createdBy": {
+		"reporter": {
 			"id": "asdasfasfqwafw2",
 			"username": "your_username"
 		}
@@ -266,6 +266,10 @@
 		}
 	},
 	"evidence": "any_domain_here",
+	"reporter": {
+		"id": "asdasfasfqwafw2",
+		"username": "your_username"
+	}
 }
 ```
 - Response Body (Success) :
@@ -301,7 +305,7 @@
 	},
 	"display": "Show",
 	"evidence": "any_domain_here",
-	"createdBy": {
+	"reporter": {
 		"username": "your_username"
 	}
 }
