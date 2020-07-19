@@ -258,18 +258,10 @@
 	"category": "Flood",
 	"status": "Verified",
 	"description": "Any description here",
-	"location": { 
-		"name": "Kec. Palu",
-		"map": {
-			"type": "Point",
-			"coordinates": [10.123, 214.12]
-		}
-	},
+	"locationName": "Kec. Palu",
+	"locationCoordinates": [10.123, 214.12],
 	"evidence": "any_domain_here",
-	"reporter": {
-		"id": "asdasfasfqwafw2",
-		"username": "your_username"
-	}
+	"reporter": "id": "asdasfasfqwafw2"
 }
 ```
 - Response Body (Success) :
