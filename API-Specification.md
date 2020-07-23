@@ -65,7 +65,6 @@
 	"errorMessage": null,
 	"errorCode": null,
 	"success": true,
-	"requestId": null,
 	"content": [{
 		"id": "asfaslfaslfbasldas",
 		"username": "your_username",
@@ -174,7 +173,10 @@
 - Response Body (Success) :
 ```
 {
-	"data": [{
+	"errorMessage": null,
+	"errorCode": null,
+	"success": true,
+	"content": [{
 		"id": "asfaslfaslfbasldas",
 		"name": "Banjir Palu",
 		"category": "Flood",
