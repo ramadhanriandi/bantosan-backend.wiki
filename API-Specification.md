@@ -229,7 +229,10 @@
 - Response Body (Success) :
 ```
 {
-	"data": {
+	"errorMessage": null,
+	"errorCode": null,
+	"success": true,
+	"value": {
 		"id": "asfaslfaslfbasldas",
 		"name": "Banjir Palu",
 		"category": "Flood",
