@@ -306,18 +306,37 @@
 		}
 	},
 	"display": "Show",
-	"evidence": "any_domain_here",
-	"reporter": {
-		"username": "your_username"
-	}
+	"evidence": "any_domain_here"
 }
 ```
 - Response Body (Success) :
 ```
 {
-	"data": {
-		"id": "asfaslfaslfbasldas"
-	}
+	"errorMessage": null,
+	"errorCode": null,
+	"success": true,
+	"value": {
+                "id": "5f194d5fb8ab3007d778b006",
+                "name": "Banjir Palu 3",
+                "category": "Flood",
+                "status": "Pending",
+                "description": "Any description here",
+                "evidence": "any_domain_here1",
+                "location": {
+                        "name": "Kec. Palu1",
+                        "map": {
+                                "type": "Point",
+                                "coordinates": [11.123, 211.12]
+                        }
+                },
+                "display": "Hidden",
+                "createdAt": 1595493727489,
+                "updatedAt": 1595493727489,
+                "reporter": {
+                        "id": "5f126fcb53a471233749cd85",
+                        "username": "username10"
+                }
+        }
 }
 ```
 
