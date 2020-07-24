@@ -261,7 +261,6 @@
 {
 	"name": "Banjir Palu",
 	"category": "Flood",
-	"status": "Verified",
 	"description": "Any description here",
 	"location": { 
 		"name": "Kec. Palu",
@@ -476,15 +475,16 @@
 		"name": "BNI",
 		"accountNumber": "1241241241",
 		"accountHolder": "Any Name Here"
-	}]
+	}],
+	"organizer": "asdfhasbfuoqowi"
 }
 ```
 - Response Body (Success) :
 ```
 {
-	"data": {
-		"id": "asfaslfaslfbasldas"
-	}
+	"errorMessage": null,
+	"errorCode": null,
+	"success": true
 }
 ```
 
