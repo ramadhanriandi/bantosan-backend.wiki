@@ -25,7 +25,7 @@
 - display: string (option: "Show", "Hidden")
 - createdAt: timestamp
 - updatedAt: timestamp
-- isDeleted: boolean
+- markForDelete: boolean
 - reporter: objectId
 
 ***
@@ -42,9 +42,8 @@
 - endDate: date (null)
 - createdAt: timestamp
 - updatedAt: timestamp
-- isDeleted: boolean
+- markForDelete: boolean
 - organizer: objectId
-- updatedBy: objectId
 - banks: [{ bankId: int, name: string, accountNumber: string, accountHolder: string }]
 - totalDonation: double
 - donationByBank: [{ bankId: int, total: double }]
@@ -59,7 +58,6 @@
 - status: string (option: "Rejected", "Pending", "Verified")
 - createdAt: timestamp
 - updatedAt: timestamp
-- createdBy: { _id: objectId, username: string }
-- updatedBy: objectId
+- donatur: objectId
 - bank: int
-- fundraising: { _id: objectId, title: string }
+- fundraising: objectId
