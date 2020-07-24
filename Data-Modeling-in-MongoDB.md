@@ -26,8 +26,7 @@
 - createdAt: timestamp
 - updatedAt: timestamp
 - isDeleted: boolean
-- reporter: { _id: objectId, username: string }
-- updatedBy: objectId
+- reporter: objectId
 
 ***
 
@@ -44,7 +43,7 @@
 - createdAt: timestamp
 - updatedAt: timestamp
 - isDeleted: boolean
-- createdBy: { _id: objectId, username: string, fullname: string }
+- organizer: objectId
 - updatedBy: objectId
 - banks: [{ bankId: int, name: string, accountNumber: string, accountHolder: string }]
 - totalDonation: double
