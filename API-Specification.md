@@ -420,7 +420,7 @@
 		"title": "Bantuan Banjir Palu",
 		"description": "Any description here",
 		"image": "asfjasasdasdafasfjwoqjfa;",
-		"days": 100,
+		"day": 100,
 		"target": 10000000.00,
 		"endDate": ISODate("2012-10-15T21:26:17Z"),
 		"createdBy": {
@@ -463,7 +463,7 @@
 	"title": "Bantuan Banjir Palu",
 	"description": "Any description here",
 	"image": "asfjasasdasdafasfjwoqjfa;",
-	"days": 80,
+	"day": 80,
 	"target": 10000000.00,
 	"banks": [{
 		"bankId": 0,
@@ -502,13 +502,9 @@
 	"title": "Bantuan Banjir Palu",
 	"description": "Any description here",
 	"image": "asfjasasdasdafasfjwoqjfa;",
-	"days": 80,
+	"day": 80,
 	"target": 10000000.00,
 	"status": "Ongoing",
-	"createdBy": {
-		"username": "your_username",
-		"fullname": "Your Fullname"
-	},
 	"banks": [{
 		"bankId": 0,
 		"name": "BNI",
@@ -603,23 +599,17 @@
 {
 	"nominal": 10000.00,
 	"proof": "asfjasasdasdafasfjwoqjfa;",
-	"createdBy": {
-		"id": "asdasfasfqwafw2",
-		"username": "your_username",
-	},
+	"donatur": "asdasfasfqwafw2",
 	"bank": 0,
-	"fundraising": {
-		"id": "asfaslfaslfbasldas"
-		"title": "Bantuan Banjir Palu"
-	}
+	"fundraising": "asfaslfaslfbasldas"
 }
 ```
 - Response Body (Success) :
 ```
 {
-	"data": {
-		"id": "asfaslfaslfbasldas"
-	}
+	"errorMessage": null,
+	"errorCode": null,
+	"success": true
 }
 ```
 
