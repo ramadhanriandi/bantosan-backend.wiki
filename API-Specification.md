@@ -538,7 +538,9 @@
 			"name": "BNI",
 			"accountNumber": "1241241241",
 			"accountHolder": "Any Name Here"
-		}]
+		}],
+                "createdAt": 123124124123,
+                "updatedAt": 123124124123
 	}
 }
 ```
