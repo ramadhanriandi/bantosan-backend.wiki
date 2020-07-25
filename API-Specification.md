@@ -516,8 +516,29 @@
 - Response Body (Success) :
 ```
 {
-	"data": {
-		"id": "asfaslfaslfbasldas"
+	"errorMessage": null,
+	"errorCode": null,
+	"success": true,
+	"value": {
+		"title": "Bantuan Banjir Palu",
+		"description": "Any description here",
+		"image": "asfjasasdasdafasfjwoqjfa;",
+		"day": 80,
+		"target": 10000000.00,
+		"status": "Ongoing",
+                "startDate": 123124124123,
+                "endDate": 123124124123,
+		"banks": [{
+			"bankId": 0,
+			"name": "BNI",
+			"accountNumber": "1241241241",
+			"accountHolder": "Any Name Here"
+		}, {
+			"bankId": 1,
+			"name": "BNI",
+			"accountNumber": "1241241241",
+			"accountHolder": "Any Name Here"
+		}]
 	}
 }
 ```
