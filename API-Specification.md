@@ -556,9 +556,9 @@
 - Response Body (Success) :
 ```
 {
-	"data": {
-		"id": "asfaslfaslfbasldas"
-	}
+	"errorMessage": null,
+	"errorCode": null,
+	"success": true
 }
 ```
 
