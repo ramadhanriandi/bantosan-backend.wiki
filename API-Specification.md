@@ -329,12 +329,7 @@
                         }
                 },
                 "display": "Hidden",
-                "createdAt": 1595493727489,
-                "updatedAt": 1595493727489,
-                "reporter": {
-                        "id": "5f126fcb53a471233749cd85",
-                        "username": "username10"
-                }
+                "updatedAt": 1595493727489
         }
 }
 ```
@@ -564,7 +559,7 @@
 		"proof": "asfjasasdasdafasfjwoqjfa;",
 		"status": "Pending",
 		"createdAt": ISODate("2012-10-15T21:26:17Z"),
-		"createdBy": {
+		"donatur": {
 			"id": "asdasfasfqwafw2",
 			"username": "your_username",
 		},
@@ -577,7 +572,7 @@
 		"proof": "asfjasasdasdafasfjwoqjfa;",
 		"status": "Pending",
 		"createdAt": ISODate("2012-10-15T21:26:17Z"),
-		"createdBy": {
+		"donatur": {
 			"id": "asdasfasfqwafw2",
 			"username": "your_username",
 		},
@@ -631,8 +626,12 @@
 - Response Body (Success) :
 ```
 {
-	"data": {
-		"id": "asfaslfaslfbasldas"
+	"errorMessage": null,
+	"errorCode": null,
+	"success": true,
+	"value": {
+		"id": "asdasfafas",
+		"status": "Unverified"
 	}
 }
 ```
