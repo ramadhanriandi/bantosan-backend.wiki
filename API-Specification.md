@@ -553,7 +553,10 @@
 - Response Body (Success) :
 ```
 {
-	"data": [{
+	"errorMessage": null,
+	"errorCode": null,
+	"success": true,
+	"content": [{
 		"id": "asfaslfaslfbasldas",
 		"nominal": 10000.00,
 		"proof": "asfjasasdasdafasfjwoqjfa;",
