@@ -365,7 +365,10 @@
 - Response Body (Success) :
 ```
 {
-	"data": [{
+	"errorMessage": null,
+	"errorCode": null,
+	"success": true,
+	"content": [{
 		"id": "asfaslfaslfbasldas",
 		"title": "Bantuan Banjir Palu",
 		"image": "asfjasasdasdafasfjwoqjfa;",
@@ -374,7 +377,7 @@
 		"status": "Ongoing",
 		"endDate": ISODate("2012-10-15T21:26:17Z"),
 		"createdAt": ISODate("2012-10-15T21:26:17Z"),
-		"createdBy": {
+		"organizer": {
 			"id": "asdasfasfqwafw2",
 			"username": "your_username",
 			"fullname": "Your Fullname"
@@ -390,7 +393,7 @@
 		"endDate": ISODate("2012-10-15T21:26:17Z"),
 		"createdAt": ISODate("2012-10-15T21:26:17Z"),
 		"updatedAt": ISODate("2012-10-15T21:26:17Z"),
-		"createdBy": {
+		"organizer": {
 			"id": "asdasfasfqwafw2",
 			"username": "your_username",
 			"fullname": "Your Fullname"
@@ -410,7 +413,10 @@
 - Response Body (Success) :
 ```
 {
-	"data": {
+	"errorMessage": null,
+	"errorCode": null,
+	"success": true,
+	"value": {
 		"id": "asfaslfaslfbasldas",
 		"title": "Bantuan Banjir Palu",
 		"description": "Any description here",
@@ -418,7 +424,8 @@
 		"day": 100,
 		"target": 10000000.00,
 		"endDate": ISODate("2012-10-15T21:26:17Z"),
-		"createdBy": {
+		"organizer": {
+			"id": "1231r2141231",
 			"fullname": "Your Fullname"
 		},
 		"updatedAt": ISODate("2012-10-15T21:26:17Z"),
