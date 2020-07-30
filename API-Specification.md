@@ -652,7 +652,6 @@
 - Request Body :
 ```
 {
-	"id": "asfaslfaslfbasldas"
 	"status": "Pending"
 }
 ```
